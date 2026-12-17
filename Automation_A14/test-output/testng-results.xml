@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-17T21:24:59 IST" name="Default suite" finished-at="2026-12-17T21:25:14 IST" duration-ms="14988">
+  <suite started-at="2026-12-17T21:46:53 IST" name="Default suite" finished-at="2026-12-17T21:46:56 IST" duration-ms="3235">
     <groups>
     </groups>
-    <test started-at="2026-12-17T21:24:59 IST" name="Default test" finished-at="2026-12-17T21:25:14 IST" duration-ms="14988">
-      <class name="Ravinesh.Login">
-        <test-method signature="tc_1()[pri:0, instance:Ravinesh.Login@5bda8e08]" started-at="2026-12-17T21:24:59 IST" name="tc_1" finished-at="2026-12-17T21:25:14 IST" duration-ms="14916" status="PASS">
+    <test started-at="2026-12-17T21:46:53 IST" name="Default test" finished-at="2026-12-17T21:46:56 IST" duration-ms="3235">
+      <class name="amitkumarsingh.AKS">
+        <test-method signature="tc_01()[pri:0, instance:amitkumarsingh.AKS@77c2494c]" started-at="2026-12-17T21:46:53 IST" name="tc_01" finished-at="2026-12-17T21:46:56 IST" duration-ms="3194" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tc_1 -->
-      </class> <!-- Ravinesh.Login -->
+        </test-method> <!-- tc_01 -->
+      </class> <!-- amitkumarsingh.AKS -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
